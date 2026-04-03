@@ -22,3 +22,18 @@ You should then be able to resync time:
 w32tm /resync
 w32tm /resync /rediscover   (If /resync doesn't work, this should)
 ```
+## Azure Domain Controllers
+
+If you are running any Domain Controllers out in Azure you may have to make the following modifications so they get time from your environment.
+```
+Change Registry Key:
+
+(HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\W32Time\TimeProviders\VMICTimeProvider\Enabled = 0)
+
+Then Run The Following:
+
+w32tm /config /syncfromflags:domhier /reliable:no /update
+Restart-Service w32time
+w32tm /resync /rediscover
+w32tm /query /source
+```
