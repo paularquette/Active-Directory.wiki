@@ -5,4 +5,5 @@
 * [Enable AD Recycle Bin](https://github.com/paularquette/Active-Directory/wiki/Enable-AD-Recycle-Bin)
 * [Enable Group Policy Central Store](https://github.com/paularquette/Active-Directory/wiki/Enable-Group-Policy-Central-Store)
 * [Redirect New Computer Objects](https://github.com/paularquette/Active-Directory/wiki/Redirect-New-Computer-Objects)
+* [Restrict RPC Ports](https://github.com/paularquette/Active-Directory/wiki/Restrict-RPC-Ports)
 * [Time Configuration](https://github.com/paularquette/Active-Directory/wiki/Time-Configuration)
